@@ -5,7 +5,7 @@ export const metadata = {
   title: 'EDC Has Mastered the Art of the Festival — PAPER',
   description: 'A 2026 EDC Las Vegas editorial by Drew Jacob.',
   alternates: { canonical: '/edc-has-mastered-the-art-of-the-festival' },
-  icons: { icon: '/icon.svg?v=3', shortcut: '/icon.svg?v=3', apple: '/icon.svg?v=3' },
+  icons: { icon: '/favicon.png?v=4', shortcut: '/favicon.png?v=4', apple: '/favicon.png?v=4' },
   openGraph: {
     title: 'EDC Has Mastered the Art of the Festival',
     description: 'Thirty years in, Electric Daisy Carnival still understands that the best festivals do not just book a lineup. They build a world.',
